@@ -1,0 +1,21 @@
+# Model weights and checkpoints
+*.pt
+*.pth
+*.npz
+
+# Datasets and archives
+data/
+*.zip
+
+# Notebook / Python cruft
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+kaggle.json
+
+# OS files
+.DS_Store
+Thumbs.db
