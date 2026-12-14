@@ -1,4 +1,4 @@
-# AgriSense Phase 2B: A Field-Robust Plant-Disease Network Built From Scratch
+# AgriSense: A Field-Robust Plant-Disease Network Built From Scratch
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aditya-shekhar-git/AgriSense/blob/main/AgriSense.ipynb)
 ![PyTorch](https://img.shields.io/badge/PyTorch-from%20scratch-ee4c2c)
