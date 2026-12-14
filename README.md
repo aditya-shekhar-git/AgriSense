@@ -1,6 +1,6 @@
 # AgriSense Phase 2B: A Field-Robust Plant-Disease Network Built From Scratch
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/AgriSense/blob/main/AgriSense_Phase2B_FromScratch.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aditya-shekhar-git/AgriSense/blob/main/AgriSense.ipynb)
 ![PyTorch](https://img.shields.io/badge/PyTorch-from%20scratch-ee4c2c)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -73,7 +73,7 @@ On PlantDoc, A7 over-predicts *Corn - Cercospora leaf spot* and *Tomato - Late b
 
 ```
 AgriSense/
-├── AgriSense_Phase2B_FromScratch.ipynb   # full pipeline: data, model, training, ablation, Grad-CAM, export
+├── AgriSense.ipynb   # full pipeline: data, model, training, ablation, Grad-CAM, export
 ├── requirements.txt
 ├── results/                              # figures and tables shown above
 │   ├── ablation_table.csv
