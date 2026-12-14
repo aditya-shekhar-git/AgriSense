@@ -1,0 +1,10 @@
+Run,What was added,Params (M),MMACs,CPU ms,PV test acc %,PlantDoc acc % (zero-shot),PlantDoc F1 (zero-shot),Holdout acc %,Holdout 95% CI,Holdout F1,Crop acc %,"Gain vs previous step (pp, holdout)"
+A0,Plain depthwise CNN (no skips),1.18,147.0,14.6,99.5,19.0,0.137,17.5,15.2-19.9,0.118,65.5,
+A1,+ residual connections,1.24,153.0,9.6,99.2,17.8,0.126,17.6,15.4-20.2,0.128,60.3,0.1
+A2,+ attention (ECA + spatial),1.24,154.0,14.6,99.0,15.8,0.108,15.3,13.1-17.7,0.103,59.4,-2.3
+A3,+ multi-scale context and fusion,1.52,173.0,16.7,99.3,15.9,0.106,15.4,13.1-17.7,0.107,60.9,0.1
+A4,+ crop head (hierarchical gating),1.52,173.0,22.1,99.6,15.3,0.115,14.9,12.6-17.2,0.113,53.8,-0.5
+A5,+ background-swap augmentation,1.52,173.0,14.8,99.0,21.3,0.175,20.2,17.6-22.6,0.164,69.2,5.3
+A6,+ MixStyle,1.52,173.0,23.2,99.0,22.3,0.183,21.8,19.1-24.4,0.18,65.5,1.6
+A7,+ background-invariance loss (FULL MODEL),1.52,173.0,16.0,98.7,21.0,0.168,20.9,18.4-23.7,0.171,68.8,-0.9
+B,A7 + 30% of PlantDoc in training (few-shot),1.52,173.0,16.8,98.5,,,42.4,39.3-45.6,0.377,81.1,21.5

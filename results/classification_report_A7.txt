@@ -1,0 +1,20 @@
+                                                    precision    recall  f1-score   support
+
+Corn (maize) - Cercospora leaf spot Gray leaf spot       0.14      0.63      0.23        68
+                        Corn (maize) - Common rust       0.35      0.09      0.15       116
+               Corn (maize) - Northern Leaf Blight       0.38      0.21      0.27       192
+                             Potato - Early blight       0.31      0.15      0.20       117
+                              Potato - Late blight       0.31      0.08      0.12       105
+                           Tomato - Bacterial spot       0.21      0.10      0.13       110
+                             Tomato - Early blight       0.17      0.35      0.23        88
+                              Tomato - Late blight       0.21      0.62      0.32       111
+                                Tomato - Leaf Mold       0.38      0.11      0.17        91
+                       Tomato - Septoria leaf spot       0.37      0.19      0.25       151
+     Tomato - Spider mites Two-spotted spider mite       0.00      0.00      0.00         2
+            Tomato - Tomato Yellow Leaf Curl Virus       0.59      0.13      0.22        76
+                      Tomato - Tomato mosaic virus       0.50      0.02      0.04        54
+                                  Tomato - healthy       0.33      0.02      0.03        63
+
+                                         micro avg       0.23      0.21      0.22      1344
+                                         macro avg       0.30      0.19      0.17      1344
+                                      weighted avg       0.33      0.21      0.20      1344
